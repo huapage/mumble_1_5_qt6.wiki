@@ -42,6 +42,8 @@ or
 
 set(CMAKE_OSX_ARCHITECTURES "x86_64" CACHE INTERNAL "" FORCE)
 
+make "-DVCPKG_TARGET_TRIPLET=x64-osx" "-Dstatic=ON" "-DCMAKE_TOOLCHAIN_FILE=~/vcpkg/scripts/buildsystems/vcpkg.cmake" "-DIce_HOME=~/vcpkg/installed/x64-osx" "-DCMAKE_BUILD_TYPE=Release" ..
+
 
 
 

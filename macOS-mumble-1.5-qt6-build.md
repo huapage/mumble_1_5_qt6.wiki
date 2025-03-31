@@ -28,4 +28,9 @@ brew install libtool
 
 brew install autoconf-archive
 
+In macOS m2 chip
+
+make "-DVCPKG_TARGET_TRIPLET=arm64-osx" "-Dstatic=ON" "-DCMAKE_TOOLCHAIN_FILE=~/vcpkg/scripts/buildsystems/vcpkg.cmake" "-DIce_HOME=~/vcpkg/installed/arm64-osx" "-DCMAKE_BUILD_TYPE=Release" ..
+
+
 

@@ -32,5 +32,16 @@ In macOS m2 chip
 
 make "-DVCPKG_TARGET_TRIPLET=arm64-osx" "-Dstatic=ON" "-DCMAKE_TOOLCHAIN_FILE=~/vcpkg/scripts/buildsystems/vcpkg.cmake" "-DIce_HOME=~/vcpkg/installed/arm64-osx" "-DCMAKE_BUILD_TYPE=Release" ..
 
+https://stackoverflow.com/questions/69803659/what-is-the-proper-way-to-build-for-macos-x86-64-using-cmake-on-apple-m1-arm
+
+for x64 build, update CMakeLists.txt
+
+set(CMAKE_OSX_ARCHITECTURES "x86_64")
+
+or
+
+set(CMAKE_OSX_ARCHITECTURES "x86_64" CACHE INTERNAL "" FORCE)
+
+
 
 

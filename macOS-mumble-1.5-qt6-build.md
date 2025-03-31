@@ -1,3 +1,6 @@
+https://github.com/mumble-voip/mumble/blob/master/docs/dev/build-instructions/build_static.md
+
+
 https://github.com/mumble-voip/mumble/issues/6626
 
 [on Nov 10, 2024](https://github.com/mumble-voip/mumble/issues/6626#issuecomment-2466566549)

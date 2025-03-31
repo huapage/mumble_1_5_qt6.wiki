@@ -1,0 +1,28 @@
+https://github.com/mumble-voip/mumble/issues/6626
+
+[on Nov 10, 2024](https://github.com/mumble-voip/mumble/issues/6626#issuecomment-2466566549)
+
+We're looking for a minimum Qt version of 6.2 since https://github.com/mumble-voip/mumble/commit/ab7285fbe3748f251cca8d0a769292561e0782a2.
+
+
+https://github.com/mumble-voip/vcpkg
+
+commit 78b752fea5157c6bade3d26c3c0cbbd32712b459 (HEAD -> master, origin/master, origin/HEAD)
+
+Author: Robert Adam <dev@robert-adam.de>
+
+Date:   Sat Mar 22 17:26:36 2025 +0100
+
+    Add SQLite QtSql dependency back as client still depends on it
+
+
+
+brew install autoconf
+
+brew install automake
+
+brew install libtool
+
+brew install autoconf-archive
+
+
